@@ -1,0 +1,10 @@
+Build a complete original point-and-click adventure game for the make.fun
+bounty "Make the best point and click game" (best-point-and-click-game-20261206-2000):
+a hand-drawn painted scene with a character, three usable-looking hotspots,
+a dialogue line, and an inventory strip with two objects. Static files under
+game/, playable in desktop Chrome with zero network requests, plus 3-4 real
+screenshots, main.ts handing in /output/dossier.json, and a public GitHub repo.
+
+Game: "The Gloaming Lantern" — Pippa Fernwhistle must relight Brindlewick's
+great lantern before the Silverwing moth migration. Original names, art drawn
+in code, puzzle chain: moth biscuit, brass key, Old Tobin, oil can, flint.
